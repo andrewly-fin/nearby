@@ -2,7 +2,7 @@
 
 A mobile web app for deciding where a group eats. Swipe on dishes, vote with friends, and see a live ranking of what the group agrees on.
 
-**Live demo:** https://reliable-narwhal-135c6f.netlify.app/ *(replace with the URL of the deployed v2 once it's up)*
+https://reliable-narwhal-135c6f.netlify.app/ *(replace with the URL of the deployed v2 once it's up)*
 
 ## What's in this repo
 
